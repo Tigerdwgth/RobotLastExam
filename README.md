@@ -6,7 +6,9 @@ A bilingual gallery of 37 real-world manipulation challenges, with video example
 
 ## Website
 
-https://tigerdwgth.github.io/RobotLastExam/
+https://robotlastexam.github.io/ — source: https://github.com/RobotLastExam/robotlastexam.github.io
+
+This repository is no longer maintained; its GitHub Pages address only redirects to the site above.
 
 ## Local preview
 
